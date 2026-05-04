@@ -1,0 +1,6 @@
+{
+  "name": "cms-extension",
+  "version": "1.0.0",
+  "description": "CMS二开功能扩展插件",
+  "main": "index.js"
+}
